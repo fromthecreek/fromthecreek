@@ -27,6 +27,10 @@
 # local db
 .pglite/
 
+# riftline browser game
+riftline/node_modules
+riftline/dist
+
 # debug
 npm-debug.log*
 yarn-debug.log*
